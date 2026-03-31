@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe11aea3094f40fd9cbbc9a892780480, type: 3}
+  m_Name: SplitterBelt
+  m_EditorClassIdentifier: Assembly-CSharp::Scripts.Items.MachineItem
+  itemName: Splitter Belt
+  itemDescription: aaaaaAAAAA
+  itemIcon: {fileID: 5631215258787321820, guid: cbe251577ebe1c0bf81fcfc4a3ddff6b, type: 3}
+  isStackable: 1
+  maxStackAmount: 99
+  MachinePrefab: {fileID: 6727221222445708224, guid: 745363cf1ac2b977cb9b62fc33196923, type: 3}
